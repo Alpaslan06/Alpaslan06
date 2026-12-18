@@ -20,7 +20,7 @@ Software Engineering graduate from **Firat University**, focused on Artificial I
 
 My engineering interests center on intelligent visual perception, neural network architectures, computer vision systems and high-performance model inference.
 
-I have a particular passion for aviation and the technologies behind modern aerial platforms. I am especially interested in the intersection of artificial intelligence, visual perception and autonomous flight.
+Beyond software engineering, I have a strong passion for aviation and the technologies behind modern aerial platforms. I am particularly interested in the intersection of artificial intelligence, visual perception and autonomous flight.
 
 My long-term ambition is to contribute to the development of intelligent perception technologies for next-generation autonomous aerial systems.
 
@@ -32,7 +32,7 @@ My long-term ambition is to contribute to the development of intelligent percept
 <tr>
 <td width="50%" valign="top">
 
-### ◈ COMPUTER VISION
+### COMPUTER VISION
 
 - Image Classification
 - Object Detection
@@ -43,7 +43,7 @@ My long-term ambition is to contribute to the development of intelligent percept
 </td>
 <td width="50%" valign="top">
 
-### ◈ ARTIFICIAL INTELLIGENCE
+### ARTIFICIAL INTELLIGENCE
 
 - Deep Learning
 - Neural Network Architectures
@@ -56,7 +56,7 @@ My long-term ambition is to contribute to the development of intelligent percept
 <tr>
 <td width="50%" valign="top">
 
-### ◈ AUTONOMOUS AVIATION
+### AUTONOMOUS AVIATION
 
 - Autonomous Aerial Systems
 - AI-based Perception
@@ -66,11 +66,11 @@ My long-term ambition is to contribute to the development of intelligent percept
 </td>
 <td width="50%" valign="top">
 
-### ◈ SOFTWARE ENGINEERING
+### SOFTWARE ENGINEERING
 
+- Python
+- C++
 - Modular Software Design
-- Python Development
-- C++ Development
 - Model Deployment
 - Performance Optimization
 
@@ -86,17 +86,19 @@ My long-term ambition is to contribute to the development of intelligent percept
 
 ### PROGRAMMING LANGUAGES
 
-<img src="https://skillicons.dev/icons?i=python,cpp&theme=dark" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
 
 <br/><br/>
 
 ### DEEP LEARNING & COMPUTER VISION
 
-<img src="https://skillicons.dev/icons?i=pytorch,opencv&theme=dark" />
-
-<br/><br/>
-
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
 <img src="https://img.shields.io/badge/FastAI-009688?style=for-the-badge"/>
+
+<br/>
+
 <img src="https://img.shields.io/badge/YOLO-263D65?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Albumentations-6B46C1?style=for-the-badge"/>
 
@@ -112,15 +114,19 @@ My long-term ambition is to contribute to the development of intelligent percept
 
 ---
 
-## CURRENT TECHNICAL FOCUS
+## SELECTED WORK
 
-| Area | Focus |
-|:---|:---|
-| Computer Vision | Object Detection & Visual Perception |
-| Deep Learning | Neural Network Architectures |
-| Object Tracking | SOT & MOT Fundamentals |
-| Model Deployment | ONNX & TensorRT |
-| Software Development | Python & C++ |
+**[Military Vehicle Classification with ViT](https://github.com/Alpaslan06/military-vehicle-classification-with-vit)**
+
+Vision Transformer-based image classification and optimized inference using ONNX and TensorRT.
+
+**[Military Aircraft Classification](https://github.com/Alpaslan06/aircraft-classifier-fastai)**
+
+Military aircraft image classification using FastAI and ResNet152.
+
+**[EuroSAT Custom CNN](https://github.com/Alpaslan06/eurosat-custom-cnn)**
+
+Satellite image classification using a custom Convolutional Neural Network.
 
 ---
 
@@ -128,7 +134,7 @@ My long-term ambition is to contribute to the development of intelligent percept
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:1B3045,100:34495E&height=110&section=footer"/>
 
-**ARTIFICIAL INTELLIGENCE · COMPUTER VISION · AVIATION**
+### ARTIFICIAL INTELLIGENCE · COMPUTER VISION · AUTONOMOUS AVIATION
 
 *Inspired by aviation. Driven by engineering.*
 
