@@ -54,16 +54,7 @@ My long-term ambition is to contribute to the development of intelligent percept
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
 
-### AUTONOMOUS AVIATION
-
-- Autonomous Aerial Systems
-- AI-based Perception
-- Intelligent Flight Technologies
-- Real-time Visual Understanding
-
-</td>
 <td width="50%" valign="top">
 
 ### SOFTWARE ENGINEERING
